@@ -2,7 +2,7 @@
 import os
 from pathlib import Path
 
-# Someone, a change, and an ending that lands in the last words.
+# Someone, a change, and reconciliation landing in the last words.
 ENTRY = "At 71, Mara sold the bakery she had run for 43 years, then queued at 6:10 every morning for one croissant until the new owner, her estranged son, stopped charging her and wrote 'for Mom, on the house' on the bag."
 assert len(ENTRY) <= 240
 
